@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="96" viewBox="0 0 840 96" role="img" aria-label="Пишемо код в Україні">
+<title>Пишемо код в Україні</title>
+<style>
+  .w { animation: w 6s ease-in-out infinite alternate; }
+  .w2 { animation-duration: 7.5s; animation-direction: alternate-reverse; }
+  @keyframes w { from { transform: translateX(-40px); } to { transform: translateX(0); } }
+  @media (prefers-reduced-motion: reduce) { .w { animation: none; } }
+</style>
+<defs>
+  <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".2" stop-color="#fff"/><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <mask id="m"><rect width="840" height="96" fill="url(#fade)"/></mask>
+</defs>
+<g mask="url(#m)" fill="none" stroke-width="3" stroke-linecap="round">
+  <path class="w" stroke="#0057B7" d="M-60 28 q40 -10 80 0 q40 10 80 0 q40 -10 80 0 q40 10 80 0 q40 -10 80 0 q40 10 80 0 q40 -10 80 0 q40 10 80 0 q40 -10 80 0 q40 10 80 0 q40 -10 80 0 q40 10 80 0"/>
+  <path class="w w2" stroke="#FFD500" d="M-60 38 q40 -10 80 0 q40 10 80 0 q40 -10 80 0 q40 10 80 0 q40 -10 80 0 q40 10 80 0 q40 -10 80 0 q40 10 80 0 q40 -10 80 0 q40 10 80 0 q40 -10 80 0 q40 10 80 0"/>
+</g>
+<g font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif">
+  <rect x="308.7" y="56" width="222.6" height="32" rx="16" fill="#0B1120" stroke="#fff" stroke-opacity=".1"/>
+  <g><clipPath id="fl32564"><rect x="324.708203125" y="64" width="24" height="16" rx="3"/></clipPath><g clip-path="url(#fl32564)"><rect x="324.708203125" y="64" width="24" height="8.0" fill="#0057B7"/><rect x="324.708203125" y="72.0" width="24" height="8.0" fill="#FFD500"/></g></g>
+  <text x="358.7" y="77" font-size="15" font-weight="600" fill="#E8EDF5">Пишемо код в Україні</text>
+</g>
+</svg>
