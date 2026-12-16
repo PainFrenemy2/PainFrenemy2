@@ -25,8 +25,8 @@
 <h3 align="center">Активність</h3>
 
 <p align="center">
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=PainFrenemy2&custom_title=%D0%A1%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0&show=prs_merged&show_icons=true&count_private=true&hide=stars,contribs,issues&disable_animations=true&rank_icon=github&locale=uk-ua&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="Статистика GitHub">
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PainFrenemy2&custom_title=%D0%9C%D0%BE%D0%B2%D0%B8+%D0%B2+%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D1%96%D1%8F%D1%85&card_width=400&layout=compact&langs_count=6&hide=standard%20ml,xslt&disable_animations=true&locale=uk-ua&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="Найчастіші мови">
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=PainFrenemy2&custom_title=%D0%A1%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0&show=prs_merged&show_icons=true&count_private=true&hide=stars,contribs,issues&disable_animations=true&rank_icon=github&locale=uk-ua&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="Статистика GitHub">
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PainFrenemy2&custom_title=%D0%9C%D0%BE%D0%B2%D0%B8+%D0%B2+%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D1%96%D1%8F%D1%85&card_width=400&layout=compact&langs_count=6&hide=standard%20ml,xslt&disable_animations=true&locale=uk-ua&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="Найчастіші мови">
 </p>
 
 <p align="center">
