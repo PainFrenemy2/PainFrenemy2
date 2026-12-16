@@ -314,10 +314,10 @@ def footer():
 def main():
     OUT.mkdir(exist_ok=True)
     files = {
-        "header.svg": header(),
-        "languages.svg": chips("l", "Мови", "// чим пишемо", LANGUAGES),
-        "platforms.svg": chips("p", "Платформи", "// під що пишемо", PLATFORMS, cols=3),
-        "footer.svg": footer(),
+        "header-dark.svg": header(),
+        "languages-dark.svg": chips("l", "Мови", "// чим пишемо", LANGUAGES),
+        "platforms-dark.svg": chips("p", "Платформи", "// під що пишемо", PLATFORMS, cols=3),
+        "footer-dark.svg": footer(),
     }
     for name, svg in files.items():
         (OUT / name).write_text(svg, encoding="utf-8", newline="\n")

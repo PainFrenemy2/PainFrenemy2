@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="PainFrenemy, розробник">
+<img src="assets/header-dark.svg" width="100%" alt="PainFrenemy, розробник">
 
 </div>
 
@@ -14,8 +14,8 @@
 - 🧩 Роблю все від і до: код, дизайн, інсталятор, оновлення, сервер
 - 🌐 Наш сайт: **[null-code.site](https://null-code.site)**
 
-<img src="assets/languages.svg" width="100%" alt="Мови: Rust, C++, C, Pawn, Python, JavaScript, HTML / CSS, SQL">
+<img src="assets/languages-dark.svg" width="100%" alt="Мови: Rust, C++, C, Pawn, Python, JavaScript, HTML / CSS, SQL">
 
-<img src="assets/platforms.svg" width="100%" alt="Платформи: Windows, Telegram, SA-MP, Веб, Linux, GitHub">
+<img src="assets/platforms-dark.svg" width="100%" alt="Платформи: Windows, Telegram, SA-MP, Веб, Linux, GitHub">
 
-<img src="assets/footer.svg" width="100%" alt="до зустрічі в іншому вимірі">
+<img src="assets/footer-dark.svg" width="100%" alt="до зустрічі в іншому вимірі">
