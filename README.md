@@ -22,4 +22,19 @@
 <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logoColor=white" alt="Windows"> <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"> <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"> <img src="https://img.shields.io/badge/SA--MP%20%2F%20open.mp-F28C28?style=for-the-badge&logoColor=white" alt="SA-MP"> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
+<h3 align="center">Активність</h3>
+
+<p align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=PainFrenemy2&show_icons=true&count_private=true&hide=stars,contribs&disable_animations=true&rank_icon=github&locale=uk-ua&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="Статистика GitHub">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PainFrenemy2&layout=compact&langs_count=8&hide=standard%20ml,xslt&disable_animations=true&locale=uk-ua&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="Найчастіші мови">
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=PainFrenemy2&locale=uk&disable_animations=true&background=0D1117&border=30363D&ring=3FB950&fire=3FB950&currStreakNum=FFFFFF&currStreakLabel=3FB950&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&border_radius=10" alt="Серія днів">
+</p>
+
+<p align="center">
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PainFrenemy2&theme=github_dark" alt="Внески за весь час">
+</p>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a7f37,100:0d1117&height=110&section=footer" width="100%" alt="">
